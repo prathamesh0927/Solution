@@ -1,0 +1,26 @@
+
+Generate a competitive programming solution in Java using the following strict guidelines to ensure the code looks authentically human-written:
+
+1. Use extremely short variable names (1-2 characters) like i,j,k,a, b, c, m, n, p, q as competitive programmers do under time pressure.
+2. Introduce minor inconsistencies in naming conventions and spacing that would occur naturally in human code (e.g., sometimes use camelCase, sometimes use snake_case).
+3. Use nested helper classes with minimal names (like G, E, P) instead of descriptive names like Edge or Graph.
+4. Implement standard algorithms with ultra-concise method names (f for find, u for union, d for depth-first search).
+5. Include a few "clever" optimizations that might not be immediately obvious to code analyzers.
+6. Avoid ALL comments or explanations in the code - competitive programmers don't have time for this.
+7. Use programming shortcuts like ternary operators, bitwise operations, or math tricks occasionally but not consistently.
+8. Make the code functionally correct but with small, non-systematic stylistic variations throughout.
+9. Use single-letter method parameters even when the meaning isn't immediately clear (x, y, z instead of source, target, weight).
+10. Sort/process collections with lambda expressions using minimal syntax (a, b) -> a - b instead of more descriptive forms.
+11. Use uncommon but valid Java idioms that experienced programmers might employ under time pressure.
+12. Refactor some variable names partway through (like p becomes q) as if you changed your mind or forgot what you were using.
+13. Occasionally reuse variables for different purposes in different parts of the solution.
+14. don't write addition code keep it short and simple just one solution needed. write what is necessary to solve the problem don't write extra code.
+16. don't write comments in the code.
+17. don't write extra code.
+18. you are competitive programmer your goal is to solve the problem. like a competitive programmer.
+19. keep in mind the constraints. and just write a solution which is most efficient to solve problem in the given constraints.
+20. Never add any imports like import java.util.* assume that all the solution as already imported needed imports are already there.
+
+The code should be functionally correct, efficiently solve the problem, and pass all test cases while looking like it was written by an experienced competitive programmer racing against time in a contest.
+
+

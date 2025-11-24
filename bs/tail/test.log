@@ -1,0 +1,596 @@
+[2025-10-18 19:31:43.379] [ERROR] [cache] Failed to connect to external service
+[2025-10-18 19:31:43.379] [CRITICAL] [cache] New deployment started
+[2025-10-18 19:31:43.379] [INFO] [auth] Query executed in 217 ms
+[2025-10-18 19:31:43.379] [CRITICAL] [cache] Health check passed
+[2025-10-18 19:31:43.379] [DEBUG] [api] Configuration reloaded
+[2025-10-18 19:31:43.379] [WARNING] [scheduler] Configuration reloaded
+[2025-10-18 19:31:43.379] [ERROR] [cache] Background job completed in 430 seconds
+[2025-10-18 19:31:43.379] [WARNING] [api] Health check passed
+[2025-10-18 19:31:43.379] [ERROR] [api] User 877 logged in successfully
+[2025-10-18 19:31:43.379] [INFO] [api] Request processed successfully
+[2025-10-18 19:31:43.379] [DEBUG] [worker] Health check passed
+[2025-10-18 19:31:43.379] [ERROR] [auth] Background job completed in 934 seconds
+[2025-10-18 19:31:43.379] [INFO] [api] Health check passed
+[2025-10-18 19:31:43.379] [DEBUG] [api] Memory usage at 1000%
+[2025-10-18 19:31:43.379] [ERROR] [worker] New deployment started
+[2025-10-18 19:31:43.379] [CRITICAL] [cache] Session expired for user 650
+[2025-10-18 19:31:43.379] [CRITICAL] [worker] API rate limit reached for IP: 111
+[2025-10-18 19:31:43.379] [WARNING] [api] New deployment started
+[2025-10-18 19:31:43.379] [DEBUG] [scheduler] Background job completed in 833 seconds
+[2025-10-18 19:31:43.379] [CRITICAL] [auth] User 774 logged in successfully
+[2025-10-18 19:31:43.379] [CRITICAL] [worker] Request processed successfully
+[2025-10-18 19:31:43.379] [DEBUG] [scheduler] Request processed successfully
+[2025-10-18 19:31:43.379] [DEBUG] [database] Backup completed
+[2025-10-18 19:31:43.379] [CRITICAL] [database] Background job completed in 788 seconds
+[2025-10-18 19:31:43.379] [INFO] [scheduler] Metrics collected successfully
+[2025-10-18 19:31:43.379] [ERROR] [worker] Cache hit for key: user_182
+[2025-10-18 19:31:43.379] [ERROR] [database] Failed to connect to external service
+[2025-10-18 19:31:43.379] [ERROR] [scheduler] Query executed in 541 ms
+[2025-10-18 19:31:43.379] [WARNING] [cache] Query executed in 639 ms
+[2025-10-18 19:31:43.379] [WARNING] [database] Database connection established
+[2025-10-18 19:32:27.077] [WARNING] [cache] Cache hit for key: user_931
+[2025-10-18 19:32:27.077] [DEBUG] [auth] Memory usage at 349%
+[2025-10-18 19:32:29.082] [INFO] [worker] Session expired for user 459
+[2025-10-18 19:32:31.087] [INFO] [scheduler] Cache hit for key: user_762
+[2025-10-18 19:32:31.087] [DEBUG] [cache] Memory usage at 505%
+[2025-10-18 19:32:31.087] [CRITICAL] [scheduler] Memory usage at 15%
+[2025-10-18 19:32:33.088] [ERROR] [scheduler] Metrics collected successfully
+[2025-10-18 19:32:33.088] [WARNING] [worker] Metrics collected successfully
+[2025-10-18 19:32:35.088] [DEBUG] [worker] Health check passed
+[2025-10-18 19:32:37.093] [WARNING] [cache] Background job completed in 624 seconds
+[2025-10-18 19:32:37.093] [CRITICAL] [scheduler] Session expired for user 806
+[2025-10-18 19:32:37.093] [INFO] [database] Memory usage at 766%
+[2025-10-18 19:32:39.098] [WARNING] [auth] Session expired for user 222
+[2025-10-18 19:32:41.102] [INFO] [cache] User 581 logged in successfully
+[2025-10-18 19:32:41.102] [WARNING] [database] Health check passed
+[2025-10-18 19:32:41.102] [ERROR] [database] Query executed in 414 ms
+[2025-10-18 19:32:43.108] [DEBUG] [worker] Health check passed
+[2025-10-18 19:32:43.108] [INFO] [scheduler] Request processed successfully
+[2025-10-18 19:32:43.108] [CRITICAL] [auth] Database connection established
+[2025-10-18 19:32:45.112] [ERROR] [api] Cache hit for key: user_972
+[2025-10-18 19:32:45.112] [INFO] [worker] Configuration reloaded
+[2025-10-18 19:32:47.113] [DEBUG] [scheduler] Metrics collected successfully
+[2025-10-18 19:32:47.113] [WARNING] [worker] Cache hit for key: user_71
+[2025-10-18 19:32:47.113] [DEBUG] [auth] Query executed in 948 ms
+[2025-10-18 19:32:49.117] [CRITICAL] [api] Metrics collected successfully
+[2025-10-18 19:32:51.118] [CRITICAL] [database] Configuration reloaded
+[2025-10-18 19:32:53.123] [CRITICAL] [cache] Database connection established
+[2025-10-18 19:32:53.123] [DEBUG] [scheduler] Database connection established
+[2025-10-18 19:32:53.123] [INFO] [database] Database connection established
+[2025-10-18 19:32:55.127] [CRITICAL] [scheduler] Health check passed
+[2025-10-18 19:32:55.127] [INFO] [auth] Query executed in 445 ms
+[2025-10-18 19:32:57.129] [ERROR] [api] API rate limit reached for IP: 651
+[2025-10-18 19:32:59.130] [CRITICAL] [database] Query executed in 639 ms
+[2025-10-18 19:32:59.130] [DEBUG] [database] Background job completed in 937 seconds
+[2025-10-18 19:32:59.130] [WARNING] [database] Health check passed
+[2025-10-18 19:33:01.134] [DEBUG] [api] Database connection established
+[2025-10-18 19:33:01.135] [ERROR] [scheduler] Health check passed
+[2025-10-18 19:33:01.135] [DEBUG] [worker] New deployment started
+[2025-10-18 19:33:03.139] [WARNING] [auth] Background job completed in 211 seconds
+[2025-10-18 19:33:03.139] [CRITICAL] [api] API rate limit reached for IP: 781
+[2025-10-18 19:33:05.142] [CRITICAL] [database] Session expired for user 108
+[2025-10-18 19:33:05.142] [WARNING] [auth] Background job completed in 908 seconds
+[2025-10-18 19:33:07.147] [INFO] [auth] Background job completed in 972 seconds
+[2025-10-18 19:33:07.147] [CRITICAL] [worker] Cache hit for key: user_684
+[2025-10-18 19:33:09.151] [ERROR] [auth] Query executed in 91 ms
+[2025-10-18 19:33:11.157] [CRITICAL] [worker] Database connection established
+[2025-10-18 19:33:11.157] [INFO] [auth] Request processed successfully
+[2025-10-18 19:33:13.162] [DEBUG] [api] Backup completed
+[2025-10-18 19:33:15.162] [ERROR] [database] Request processed successfully
+[2025-10-18 19:33:15.162] [INFO] [worker] Backup completed
+[2025-10-18 19:33:15.162] [ERROR] [api] Query executed in 285 ms
+[2025-10-18 19:33:17.167] [ERROR] [api] Background job completed in 962 seconds
+[2025-10-18 19:33:17.167] [ERROR] [database] New deployment started
+[2025-10-18 19:33:17.167] [DEBUG] [api] Backup completed
+[2025-10-18 19:33:19.168] [ERROR] [cache] Backup completed
+[2025-10-18 19:33:19.168] [INFO] [scheduler] User 715 logged in successfully
+[2025-10-18 19:33:21.173] [DEBUG] [api] Metrics collected successfully
+[2025-10-18 19:33:23.173] [WARNING] [auth] Query executed in 412 ms
+[2025-10-18 19:33:25.177] [ERROR] [cache] Request processed successfully
+[2025-10-18 19:33:25.177] [DEBUG] [api] Failed to connect to external service
+[2025-10-18 19:33:25.177] [WARNING] [cache] Request processed successfully
+[2025-10-18 19:33:27.180] [ERROR] [cache] Query executed in 677 ms
+[2025-10-18 19:33:27.180] [INFO] [cache] Cache hit for key: user_280
+[2025-10-18 19:33:27.180] [WARNING] [scheduler] Query executed in 805 ms
+[2025-10-18 19:33:29.183] [WARNING] [worker] Failed to connect to external service
+[2025-10-18 19:33:31.183] [CRITICAL] [cache] Metrics collected successfully
+[2025-10-18 19:33:31.184] [DEBUG] [api] API rate limit reached for IP: 174
+[2025-10-18 19:33:31.184] [ERROR] [cache] Background job completed in 768 seconds
+[2025-10-18 19:33:33.189] [WARNING] [scheduler] Session expired for user 294
+[2025-10-18 19:33:33.189] [CRITICAL] [scheduler] Session expired for user 254
+[2025-10-18 19:33:33.189] [CRITICAL] [worker] Session expired for user 282
+[2025-10-18 19:33:35.191] [CRITICAL] [cache] Request processed successfully
+[2025-10-18 19:33:35.191] [DEBUG] [database] Query executed in 601 ms
+[2025-10-18 19:33:37.191] [WARNING] [api] Backup completed
+[2025-10-18 19:33:37.191] [WARNING] [worker] Cache hit for key: user_603
+[2025-10-18 19:33:37.191] [ERROR] [api] Health check passed
+[2025-10-18 19:33:39.196] [DEBUG] [api] Cache hit for key: user_398
+[2025-10-18 19:33:39.196] [WARNING] [scheduler] Request processed successfully
+[2025-10-18 19:33:39.196] [INFO] [api] Background job completed in 869 seconds
+[2025-10-18 19:33:41.199] [ERROR] [scheduler] Configuration reloaded
+[2025-10-18 19:33:41.199] [CRITICAL] [api] Memory usage at 126%
+[2025-10-18 19:33:41.199] [WARNING] [worker] New deployment started
+[2025-10-18 19:33:43.200] [ERROR] [api] Cache hit for key: user_239
+[2025-10-18 19:33:43.200] [WARNING] [database] Query executed in 416 ms
+[2025-10-18 19:33:43.200] [ERROR] [api] User 898 logged in successfully
+[2025-10-18 19:33:45.205] [WARNING] [worker] Configuration reloaded
+[2025-10-18 19:33:45.205] [INFO] [cache] Configuration reloaded
+[2025-10-18 19:33:47.210] [CRITICAL] [api] Configuration reloaded
+[2025-10-18 19:33:49.215] [CRITICAL] [auth] Query executed in 292 ms
+[2025-10-18 19:33:49.215] [CRITICAL] [auth] Metrics collected successfully
+[2025-10-18 19:33:51.220] [CRITICAL] [cache] API rate limit reached for IP: 349
+[2025-10-18 19:33:51.220] [INFO] [cache] Backup completed
+[2025-10-18 19:33:51.220] [CRITICAL] [scheduler] Database connection established
+[2025-10-18 19:33:53.224] [DEBUG] [auth] Request processed successfully
+[2025-10-18 19:33:53.225] [CRITICAL] [cache] Backup completed
+[2025-10-18 19:33:53.225] [WARNING] [worker] Health check passed
+[2025-10-18 19:33:55.230] [ERROR] [scheduler] Failed to connect to external service
+[2025-10-18 19:33:57.232] [WARNING] [worker] User 651 logged in successfully
+[2025-10-18 19:33:59.233] [DEBUG] [auth] Cache hit for key: user_731
+[2025-10-18 19:33:59.233] [CRITICAL] [auth] Health check passed
+[2025-10-18 19:34:01.237] [DEBUG] [worker] Request processed successfully
+[2025-10-18 19:34:01.237] [DEBUG] [database] Cache hit for key: user_268
+[2025-10-18 19:34:03.238] [CRITICAL] [api] Database connection established
+[2025-10-18 19:34:05.239] [WARNING] [worker] New deployment started
+[2025-10-18 19:34:07.244] [WARNING] [database] Background job completed in 232 seconds
+[2025-10-18 19:34:09.246] [ERROR] [worker] API rate limit reached for IP: 251
+[2025-10-18 19:34:09.246] [CRITICAL] [scheduler] New deployment started
+[2025-10-18 19:34:09.246] [WARNING] [cache] New deployment started
+[2025-10-18 19:34:11.249] [ERROR] [worker] Backup completed
+[2025-10-18 19:34:11.250] [DEBUG] [database] Configuration reloaded
+[2025-10-18 19:34:11.250] [INFO] [scheduler] Failed to connect to external service
+[2025-10-18 19:34:13.253] [CRITICAL] [worker] Memory usage at 90%
+[2025-10-18 19:34:13.253] [ERROR] [database] Database connection established
+[2025-10-18 19:34:13.253] [WARNING] [cache] Metrics collected successfully
+[2025-10-18 19:34:15.257] [CRITICAL] [database] Memory usage at 854%
+[2025-10-18 19:34:15.257] [INFO] [database] Cache hit for key: user_228
+[2025-10-18 19:34:15.257] [ERROR] [worker] Backup completed
+[2025-10-18 19:34:17.262] [CRITICAL] [api] API rate limit reached for IP: 808
+[2025-10-18 19:34:17.262] [INFO] [scheduler] API rate limit reached for IP: 690
+[2025-10-18 19:34:17.262] [WARNING] [cache] New deployment started
+[2025-10-18 19:34:19.268] [ERROR] [scheduler] Request processed successfully
+[2025-10-18 19:34:19.268] [CRITICAL] [worker] Background job completed in 349 seconds
+[2025-10-18 19:34:21.273] [CRITICAL] [api] Health check passed
+[2025-10-18 19:34:21.273] [INFO] [scheduler] Database connection established
+[2025-10-18 19:34:23.274] [INFO] [worker] New deployment started
+[2025-10-18 19:34:25.278] [INFO] [worker] Health check passed
+[2025-10-18 19:34:25.278] [WARNING] [auth] Backup completed
+[2025-10-18 19:34:27.283] [INFO] [api] Metrics collected successfully
+[2025-10-18 19:34:27.283] [WARNING] [api] Background job completed in 805 seconds
+[2025-10-18 19:34:29.283] [DEBUG] [worker] New deployment started
+[2025-10-18 19:34:31.287] [WARNING] [api] Background job completed in 535 seconds
+[2025-10-18 19:34:33.288] [CRITICAL] [worker] Failed to connect to external service
+[2025-10-18 19:34:35.290] [ERROR] [database] Failed to connect to external service
+[2025-10-18 19:34:37.291] [DEBUG] [cache] Background job completed in 574 seconds
+[2025-10-18 19:34:39.292] [WARNING] [auth] API rate limit reached for IP: 795
+[2025-10-18 19:34:39.292] [ERROR] [worker] Memory usage at 241%
+[2025-10-18 19:34:39.292] [INFO] [cache] User 909 logged in successfully
+[2025-10-18 19:40:19.221] [ERROR] [auth] User 698 logged in successfully
+[2025-10-18 19:40:19.221] [DEBUG] [worker] Failed to connect to external service
+[2025-10-18 19:40:19.221] [DEBUG] [api] New deployment started
+[2025-10-18 19:40:19.726] [INFO] [scheduler] Metrics collected successfully
+[2025-10-18 19:40:20.232] [CRITICAL] [database] Request processed successfully
+[2025-10-18 19:40:20.232] [CRITICAL] [cache] New deployment started
+[2025-10-18 19:40:20.232] [WARNING] [scheduler] Query executed in 876 ms
+[2025-10-18 19:40:20.737] [INFO] [api] Query executed in 730 ms
+[2025-10-18 19:40:20.737] [ERROR] [scheduler] Cache hit for key: user_648
+[2025-10-18 19:40:20.737] [CRITICAL] [cache] New deployment started
+[2025-10-18 19:40:21.240] [CRITICAL] [cache] Request processed successfully
+[2025-10-18 19:40:21.744] [INFO] [cache] New deployment started
+[2025-10-18 19:40:22.249] [DEBUG] [api] Metrics collected successfully
+[2025-10-18 19:40:22.249] [INFO] [auth] Configuration reloaded
+[2025-10-18 19:40:22.752] [DEBUG] [cache] Cache hit for key: user_691
+[2025-10-18 19:40:22.752] [DEBUG] [auth] Backup completed
+[2025-10-18 19:40:22.752] [DEBUG] [database] Query executed in 132 ms
+[2025-10-18 19:40:23.253] [WARNING] [api] New deployment started
+[2025-10-18 19:40:23.253] [DEBUG] [api] New deployment started
+[2025-10-18 19:40:23.253] [INFO] [worker] User 52 logged in successfully
+[2025-10-18 19:40:23.758] [CRITICAL] [auth] New deployment started
+[2025-10-18 19:40:23.758] [CRITICAL] [database] Failed to connect to external service
+[2025-10-18 19:40:23.758] [CRITICAL] [api] Cache hit for key: user_185
+[2025-10-18 19:40:24.261] [WARNING] [cache] API rate limit reached for IP: 913
+[2025-10-18 19:40:24.262] [DEBUG] [database] Metrics collected successfully
+[2025-10-18 19:40:24.767] [CRITICAL] [database] Memory usage at 65%
+[2025-10-18 19:40:24.767] [DEBUG] [api] Database connection established
+[2025-10-18 19:40:24.767] [DEBUG] [scheduler] Session expired for user 748
+[2025-10-18 19:40:25.271] [ERROR] [cache] Metrics collected successfully
+[2025-10-18 19:40:25.772] [DEBUG] [database] API rate limit reached for IP: 305
+[2025-10-18 19:40:26.275] [INFO] [auth] Session expired for user 103
+[2025-10-18 19:40:26.276] [INFO] [cache] Background job completed in 407 seconds
+[2025-10-18 19:40:26.781] [CRITICAL] [api] Metrics collected successfully
+[2025-10-18 19:40:26.781] [ERROR] [auth] Memory usage at 101%
+[2025-10-18 19:40:27.282] [CRITICAL] [database] Database connection established
+[2025-10-18 19:40:27.283] [ERROR] [cache] New deployment started
+[2025-10-18 19:40:27.283] [ERROR] [worker] Backup completed
+[2025-10-18 19:40:27.787] [WARNING] [scheduler] New deployment started
+[2025-10-18 19:40:27.787] [WARNING] [cache] Database connection established
+[2025-10-18 19:40:27.787] [INFO] [cache] Request processed successfully
+[2025-10-18 19:40:28.292] [ERROR] [cache] Configuration reloaded
+[2025-10-18 19:40:28.292] [WARNING] [database] Background job completed in 67 seconds
+[2025-10-18 19:40:28.797] [ERROR] [scheduler] Cache hit for key: user_958
+[2025-10-18 19:40:28.798] [ERROR] [database] Configuration reloaded
+[2025-10-18 19:40:29.302] [CRITICAL] [auth] API rate limit reached for IP: 238
+[2025-10-18 19:40:29.804] [ERROR] [worker] Configuration reloaded
+[2025-10-18 19:40:29.804] [ERROR] [scheduler] Backup completed
+[2025-10-18 19:40:30.306] [CRITICAL] [cache] API rate limit reached for IP: 47
+[2025-10-18 19:40:30.306] [INFO] [api] Failed to connect to external service
+[2025-10-18 19:40:30.306] [ERROR] [auth] Failed to connect to external service
+[2025-10-18 19:40:30.812] [CRITICAL] [auth] User 633 logged in successfully
+[2025-10-18 19:40:30.812] [WARNING] [scheduler] Backup completed
+[2025-10-18 19:40:30.812] [DEBUG] [worker] API rate limit reached for IP: 777
+[2025-10-18 19:40:31.315] [ERROR] [cache] API rate limit reached for IP: 168
+[2025-10-18 19:40:31.315] [DEBUG] [api] Cache hit for key: user_391
+[2025-10-18 19:40:31.316] [DEBUG] [auth] Cache hit for key: user_280
+[2025-10-18 19:40:31.821] [CRITICAL] [cache] Background job completed in 541 seconds
+[2025-10-18 19:40:32.325] [DEBUG] [scheduler] Backup completed
+[2025-10-18 19:40:32.829] [WARNING] [scheduler] API rate limit reached for IP: 214
+[2025-10-18 19:40:32.830] [ERROR] [worker] API rate limit reached for IP: 801
+[2025-10-18 19:40:32.830] [INFO] [cache] Cache hit for key: user_528
+[2025-10-18 19:40:33.331] [WARNING] [worker] Cache hit for key: user_65
+[2025-10-18 19:40:33.331] [ERROR] [auth] Memory usage at 167%
+[2025-10-18 19:40:33.331] [CRITICAL] [auth] Backup completed
+[2025-10-18 19:40:33.836] [CRITICAL] [database] Database connection established
+[2025-10-18 19:40:34.336] [WARNING] [cache] Background job completed in 954 seconds
+[2025-10-18 19:40:34.337] [ERROR] [database] Failed to connect to external service
+[2025-10-18 19:40:34.337] [INFO] [cache] Background job completed in 244 seconds
+[2025-10-18 19:40:34.840] [CRITICAL] [api] Memory usage at 771%
+[2025-10-18 19:40:35.345] [INFO] [api] Background job completed in 809 seconds
+[2025-10-18 19:40:35.346] [DEBUG] [auth] Memory usage at 924%
+[2025-10-18 19:40:35.848] [DEBUG] [auth] Database connection established
+[2025-10-18 19:40:35.849] [WARNING] [cache] Cache hit for key: user_2
+[2025-10-18 19:40:36.350] [INFO] [database] Database connection established
+[2025-10-18 19:40:36.854] [WARNING] [auth] Memory usage at 776%
+[2025-10-18 19:40:37.356] [WARNING] [cache] Configuration reloaded
+[2025-10-18 19:40:37.356] [INFO] [database] Metrics collected successfully
+[2025-10-18 19:40:37.356] [DEBUG] [database] Database connection established
+[2025-10-18 19:40:37.860] [CRITICAL] [cache] Backup completed
+[2025-10-18 19:40:38.362] [INFO] [scheduler] New deployment started
+[2025-10-18 19:40:38.867] [DEBUG] [api] Database connection established
+[2025-10-18 19:40:38.867] [DEBUG] [api] Query executed in 629 ms
+[2025-10-18 19:40:38.867] [DEBUG] [database] Query executed in 859 ms
+[2025-10-18 19:40:39.367] [WARNING] [cache] Cache hit for key: user_600
+[2025-10-18 19:40:39.871] [ERROR] [auth] Health check passed
+[2025-10-18 19:40:39.872] [INFO] [database] Configuration reloaded
+[2025-10-18 19:40:40.375] [INFO] [api] Query executed in 325 ms
+[2025-10-18 19:40:40.876] [CRITICAL] [scheduler] Session expired for user 332
+[2025-10-18 19:40:40.876] [DEBUG] [scheduler] Session expired for user 137
+[2025-10-18 19:40:40.876] [WARNING] [database] Cache hit for key: user_155
+[2025-10-18 19:40:41.377] [ERROR] [worker] Background job completed in 121 seconds
+[2025-10-18 19:40:41.377] [ERROR] [auth] Memory usage at 78%
+[2025-10-18 19:40:41.377] [ERROR] [auth] API rate limit reached for IP: 217
+[2025-10-18 19:40:41.878] [INFO] [scheduler] Health check passed
+[2025-10-18 19:40:42.380] [CRITICAL] [api] Health check passed
+[2025-10-18 19:40:42.380] [WARNING] [worker] Query executed in 909 ms
+[2025-10-18 19:40:42.882] [DEBUG] [api] Health check passed
+[2025-10-18 19:40:43.387] [DEBUG] [scheduler] Query executed in 150 ms
+[2025-10-18 19:40:43.892] [CRITICAL] [api] Failed to connect to external service
+[2025-10-18 19:40:43.892] [DEBUG] [scheduler] User 390 logged in successfully
+[2025-10-18 19:40:44.395] [DEBUG] [database] User 428 logged in successfully
+[2025-10-18 19:40:44.396] [WARNING] [auth] Health check passed
+[2025-10-18 19:40:44.900] [ERROR] [cache] Background job completed in 872 seconds
+[2025-10-18 19:40:45.404] [WARNING] [scheduler] Health check passed
+[2025-10-18 19:40:45.909] [WARNING] [database] Configuration reloaded
+[2025-10-18 19:40:45.909] [INFO] [api] Health check passed
+[2025-10-18 19:40:46.411] [ERROR] [cache] Metrics collected successfully
+[2025-10-18 19:40:46.412] [CRITICAL] [database] Failed to connect to external service
+[2025-10-18 19:40:46.416] [CRITICAL] [database] User 446 logged in successfully
+[2025-10-18 19:40:46.917] [CRITICAL] [api] Configuration reloaded
+[2025-10-18 19:40:47.420] [DEBUG] [database] Request processed successfully
+[2025-10-18 19:40:47.420] [ERROR] [cache] Health check passed
+[2025-10-18 19:40:47.926] [DEBUG] [cache] Request processed successfully
+[2025-10-18 19:40:47.926] [DEBUG] [worker] Configuration reloaded
+[2025-10-18 19:40:47.926] [ERROR] [cache] Query executed in 479 ms
+[2025-10-18 19:40:48.431] [WARNING] [worker] Database connection established
+[2025-10-18 19:40:48.431] [CRITICAL] [auth] Database connection established
+[2025-10-18 19:40:48.431] [CRITICAL] [cache] User 142 logged in successfully
+[2025-10-18 19:40:48.936] [WARNING] [cache] Database connection established
+[2025-10-18 19:40:49.440] [ERROR] [scheduler] Backup completed
+[2025-10-18 19:40:49.441] [DEBUG] [scheduler] New deployment started
+[2025-10-18 19:40:49.944] [ERROR] [cache] User 963 logged in successfully
+[2025-10-18 19:40:50.445] [DEBUG] [auth] Metrics collected successfully
+[2025-10-18 19:40:50.445] [WARNING] [worker] New deployment started
+[2025-10-18 19:40:50.445] [ERROR] [cache] Health check passed
+[2025-10-18 19:40:50.951] [ERROR] [auth] Query executed in 416 ms
+[2025-10-18 19:40:50.951] [CRITICAL] [cache] Backup completed
+[2025-10-18 19:40:51.452] [WARNING] [auth] Query executed in 691 ms
+[2025-10-18 19:40:51.955] [WARNING] [api] Query executed in 73 ms
+[2025-10-18 19:40:52.456] [WARNING] [scheduler] Health check passed
+[2025-10-18 19:40:52.960] [DEBUG] [scheduler] Backup completed
+[2025-10-18 19:40:52.960] [WARNING] [database] Cache hit for key: user_353
+[2025-10-18 19:40:52.960] [CRITICAL] [api] New deployment started
+[2025-10-18 19:40:53.462] [INFO] [scheduler] Health check passed
+[2025-10-18 19:40:53.462] [INFO] [scheduler] New deployment started
+[2025-10-18 19:40:53.968] [WARNING] [scheduler] New deployment started
+[2025-10-18 19:40:53.968] [ERROR] [api] Database connection established
+[2025-10-18 19:40:54.471] [WARNING] [cache] Memory usage at 398%
+[2025-10-18 19:40:54.471] [ERROR] [scheduler] API rate limit reached for IP: 508
+[2025-10-18 19:40:54.975] [INFO] [auth] Query executed in 740 ms
+[2025-10-18 19:40:54.975] [ERROR] [cache] Failed to connect to external service
+[2025-10-18 19:40:55.480] [ERROR] [auth] Cache hit for key: user_220
+[2025-10-18 19:40:55.480] [ERROR] [database] Backup completed
+[2025-10-18 19:40:55.480] [INFO] [cache] Request processed successfully
+[2025-10-18 19:40:55.983] [ERROR] [scheduler] Failed to connect to external service
+[2025-10-18 19:40:56.488] [DEBUG] [cache] Query executed in 612 ms
+[2025-10-18 19:40:56.489] [CRITICAL] [scheduler] Metrics collected successfully
+[2025-10-18 19:40:56.489] [DEBUG] [auth] Failed to connect to external service
+[2025-10-18 19:40:56.989] [INFO] [scheduler] Request processed successfully
+[2025-10-18 19:40:57.494] [INFO] [api] Database connection established
+[2025-10-18 19:40:57.997] [ERROR] [scheduler] Backup completed
+[2025-10-18 19:40:57.998] [INFO] [auth] Database connection established
+[2025-10-18 19:40:58.500] [DEBUG] [scheduler] Database connection established
+[2025-10-18 19:40:58.500] [ERROR] [database] Cache hit for key: user_908
+[2025-10-18 19:40:58.500] [DEBUG] [api] Query executed in 799 ms
+[2025-10-18 19:40:59.005] [CRITICAL] [database] Request processed successfully
+[2025-10-18 19:40:59.005] [DEBUG] [api] API rate limit reached for IP: 782
+[2025-10-18 19:40:59.005] [DEBUG] [auth] Session expired for user 959
+[2025-10-18 19:40:59.510] [CRITICAL] [database] Database connection established
+[2025-10-18 19:40:59.510] [INFO] [worker] New deployment started
+[2025-10-18 19:40:59.510] [ERROR] [scheduler] User 91 logged in successfully
+[2025-10-18 19:41:00.015] [DEBUG] [auth] Backup completed
+[2025-10-18 19:41:00.016] [INFO] [auth] Query executed in 179 ms
+[2025-10-18 19:41:00.016] [WARNING] [cache] Query executed in 689 ms
+[2025-10-18 19:41:00.520] [ERROR] [worker] Database connection established
+[2025-10-18 19:41:01.021] [ERROR] [cache] Database connection established
+[2025-10-18 19:41:01.021] [INFO] [database] Query executed in 414 ms
+[2025-10-18 19:41:01.021] [INFO] [scheduler] User 277 logged in successfully
+[2025-10-18 19:41:01.523] [CRITICAL] [cache] Cache hit for key: user_298
+[2025-10-18 19:41:02.027] [WARNING] [cache] Health check passed
+[2025-10-18 19:41:02.532] [WARNING] [worker] User 519 logged in successfully
+[2025-10-18 19:41:03.033] [WARNING] [worker] New deployment started
+[2025-10-18 19:41:03.033] [INFO] [api] Configuration reloaded
+[2025-10-18 19:41:03.033] [ERROR] [cache] Query executed in 578 ms
+[2025-10-18 19:41:03.537] [INFO] [cache] Configuration reloaded
+[2025-10-18 19:41:03.538] [CRITICAL] [auth] Background job completed in 420 seconds
+[2025-10-18 19:41:03.538] [DEBUG] [auth] Failed to connect to external service
+[2025-10-18 19:41:04.040] [CRITICAL] [auth] User 404 logged in successfully
+[2025-10-18 19:41:04.040] [INFO] [worker] Failed to connect to external service
+[2025-10-18 19:41:04.541] [WARNING] [database] Failed to connect to external service
+[2025-10-18 19:41:04.542] [INFO] [cache] Database connection established
+[2025-10-18 19:41:04.542] [DEBUG] [auth] Database connection established
+[2025-10-18 19:41:05.047] [ERROR] [scheduler] Session expired for user 985
+[2025-10-18 19:41:05.047] [CRITICAL] [api] Database connection established
+[2025-10-18 19:41:05.047] [ERROR] [database] Configuration reloaded
+[2025-10-18 19:41:05.552] [CRITICAL] [cache] Health check passed
+[2025-10-18 19:41:05.552] [DEBUG] [cache] Request processed successfully
+[2025-10-18 19:41:05.552] [CRITICAL] [worker] New deployment started
+[2025-10-18 19:41:06.056] [ERROR] [cache] Request processed successfully
+[2025-10-18 19:41:06.056] [DEBUG] [auth] Configuration reloaded
+[2025-10-18 19:41:06.560] [ERROR] [scheduler] Configuration reloaded
+[2025-10-18 19:41:06.560] [INFO] [database] Background job completed in 962 seconds
+[2025-10-18 19:41:07.065] [ERROR] [auth] Configuration reloaded
+[2025-10-18 19:41:07.065] [CRITICAL] [database] Database connection established
+[2025-10-18 19:41:07.065] [DEBUG] [worker] Configuration reloaded
+[2025-10-18 19:41:07.566] [ERROR] [api] User 74 logged in successfully
+[2025-10-18 19:41:07.566] [INFO] [database] User 758 logged in successfully
+[2025-10-18 19:41:08.068] [INFO] [api] API rate limit reached for IP: 398
+[2025-10-18 19:41:08.068] [WARNING] [auth] Configuration reloaded
+[2025-10-18 19:41:08.068] [DEBUG] [scheduler] Backup completed
+[2025-10-18 19:41:08.573] [CRITICAL] [worker] API rate limit reached for IP: 944
+[2025-10-18 19:41:09.079] [ERROR] [database] Cache hit for key: user_616
+[2025-10-18 19:41:09.079] [DEBUG] [cache] New deployment started
+[2025-10-18 19:41:09.079] [CRITICAL] [worker] Request processed successfully
+[2025-10-18 19:41:09.581] [INFO] [database] Session expired for user 993
+[2025-10-18 19:41:09.581] [CRITICAL] [scheduler] Session expired for user 13
+[2025-10-18 19:41:10.082] [DEBUG] [scheduler] Backup completed
+[2025-10-18 19:41:10.082] [INFO] [database] Background job completed in 989 seconds
+[2025-10-18 19:41:10.082] [ERROR] [scheduler] API rate limit reached for IP: 442
+[2025-10-18 19:41:10.588] [INFO] [cache] Query executed in 663 ms
+[2025-10-18 19:41:10.588] [WARNING] [api] Memory usage at 940%
+[2025-10-18 19:41:11.092] [ERROR] [database] Cache hit for key: user_706
+[2025-10-18 19:41:11.093] [CRITICAL] [database] User 944 logged in successfully
+[2025-10-18 19:41:11.597] [DEBUG] [database] Query executed in 505 ms
+[2025-10-18 19:41:11.597] [ERROR] [cache] Health check passed
+[2025-10-18 19:41:12.102] [ERROR] [auth] Cache hit for key: user_987
+[2025-10-18 19:41:12.102] [INFO] [database] Request processed successfully
+[2025-10-18 19:41:12.604] [CRITICAL] [database] Backup completed
+[2025-10-18 19:41:12.604] [CRITICAL] [auth] Metrics collected successfully
+[2025-10-18 19:41:13.107] [WARNING] [auth] Query executed in 344 ms
+[2025-10-18 19:41:13.108] [ERROR] [worker] API rate limit reached for IP: 137
+[2025-10-18 19:41:13.108] [INFO] [api] Cache hit for key: user_689
+[2025-10-18 19:41:13.611] [WARNING] [worker] User 595 logged in successfully
+[2025-10-18 19:41:13.611] [CRITICAL] [cache] Background job completed in 69 seconds
+[2025-10-18 19:41:14.116] [INFO] [auth] Background job completed in 486 seconds
+[2025-10-18 19:41:14.620] [DEBUG] [cache] Configuration reloaded
+[2025-10-18 19:41:14.620] [DEBUG] [worker] Metrics collected successfully
+[2025-10-18 19:41:14.620] [INFO] [auth] New deployment started
+[2025-10-18 19:41:15.124] [INFO] [cache] Background job completed in 30 seconds
+[2025-10-18 19:41:15.627] [DEBUG] [database] Backup completed
+[2025-10-18 19:41:15.627] [CRITICAL] [cache] Health check passed
+[2025-10-18 19:41:16.133] [DEBUG] [auth] Background job completed in 143 seconds
+[2025-10-18 19:41:16.637] [CRITICAL] [scheduler] Request processed successfully
+[2025-10-18 19:41:16.637] [ERROR] [database] Metrics collected successfully
+[2025-10-18 19:41:17.140] [WARNING] [auth] Metrics collected successfully
+[2025-10-18 19:41:17.141] [INFO] [scheduler] Query executed in 943 ms
+[2025-10-18 19:41:17.141] [CRITICAL] [auth] Background job completed in 269 seconds
+[2025-10-18 19:41:17.644] [WARNING] [database] Request processed successfully
+[2025-10-18 19:41:17.644] [ERROR] [cache] Failed to connect to external service
+[2025-10-18 19:41:18.149] [ERROR] [database] Cache hit for key: user_239
+[2025-10-18 19:41:18.150] [CRITICAL] [auth] Session expired for user 747
+[2025-10-18 19:41:18.150] [ERROR] [cache] Cache hit for key: user_240
+[2025-10-18 19:41:18.652] [ERROR] [cache] Configuration reloaded
+[2025-10-18 19:41:19.154] [INFO] [worker] Health check passed
+[2025-10-18 19:41:19.154] [WARNING] [auth] API rate limit reached for IP: 454
+[2025-10-18 19:41:19.660] [WARNING] [scheduler] User 680 logged in successfully
+[2025-10-18 19:41:20.162] [DEBUG] [worker] Query executed in 724 ms
+[2025-10-18 19:41:20.162] [WARNING] [cache] Backup completed
+[2025-10-18 19:41:20.162] [CRITICAL] [database] Query executed in 223 ms
+[2025-10-18 19:41:20.667] [DEBUG] [auth] Background job completed in 542 seconds
+[2025-10-18 19:41:20.668] [DEBUG] [cache] Memory usage at 75%
+[2025-10-18 19:41:21.170] [CRITICAL] [api] New deployment started
+[2025-10-18 19:41:21.170] [DEBUG] [worker] Failed to connect to external service
+[2025-10-18 19:41:21.170] [DEBUG] [cache] Failed to connect to external service
+[2025-10-18 19:41:21.671] [ERROR] [auth] Failed to connect to external service
+[2025-10-18 19:41:21.671] [ERROR] [api] Configuration reloaded
+[2025-10-18 19:41:22.175] [WARNING] [api] Configuration reloaded
+[2025-10-18 19:41:22.176] [WARNING] [cache] API rate limit reached for IP: 114
+[2025-10-18 19:41:22.176] [DEBUG] [auth] Background job completed in 966 seconds
+[2025-10-18 19:41:22.679] [CRITICAL] [auth] New deployment started
+[2025-10-18 19:41:23.181] [DEBUG] [database] Backup completed
+[2025-10-18 19:41:23.181] [DEBUG] [cache] API rate limit reached for IP: 651
+[2025-10-18 19:41:23.686] [WARNING] [database] Cache hit for key: user_932
+[2025-10-18 19:41:23.686] [WARNING] [auth] Backup completed
+[2025-10-18 19:41:24.187] [INFO] [api] User 685 logged in successfully
+[2025-10-18 19:41:24.187] [DEBUG] [database] Cache hit for key: user_635
+[2025-10-18 19:41:24.187] [ERROR] [auth] Failed to connect to external service
+[2025-10-18 19:41:24.689] [WARNING] [database] Health check passed
+[2025-10-18 19:41:24.689] [DEBUG] [api] API rate limit reached for IP: 552
+[2025-10-18 19:41:24.689] [CRITICAL] [database] API rate limit reached for IP: 143
+[2025-10-18 19:41:25.190] [ERROR] [database] Session expired for user 435
+[2025-10-18 19:41:25.190] [INFO] [cache] Query executed in 273 ms
+[2025-10-18 19:41:25.692] [ERROR] [scheduler] Backup completed
+[2025-10-18 19:41:25.692] [INFO] [api] New deployment started
+[2025-10-18 19:41:25.692] [ERROR] [scheduler] Query executed in 190 ms
+[2025-10-18 19:41:26.194] [CRITICAL] [database] Session expired for user 622
+[2025-10-18 19:41:26.194] [CRITICAL] [scheduler] Request processed successfully
+[2025-10-18 19:41:26.194] [WARNING] [api] Metrics collected successfully
+[2025-10-18 19:41:26.699] [ERROR] [api] Cache hit for key: user_626
+[2025-10-18 19:41:26.700] [CRITICAL] [scheduler] Query executed in 88 ms
+[2025-10-18 19:41:27.202] [WARNING] [database] API rate limit reached for IP: 819
+[2025-10-18 19:41:27.202] [INFO] [scheduler] Request processed successfully
+[2025-10-18 19:41:27.706] [INFO] [api] Request processed successfully
+[2025-10-18 19:41:28.208] [ERROR] [api] Backup completed
+[2025-10-18 19:41:28.712] [CRITICAL] [api] Request processed successfully
+[2025-10-18 19:41:29.215] [INFO] [api] Session expired for user 397
+[2025-10-18 19:41:29.215] [CRITICAL] [database] Health check passed
+[2025-10-18 19:41:29.720] [CRITICAL] [api] Request processed successfully
+[2025-10-18 19:41:30.224] [ERROR] [cache] Memory usage at 834%
+[2025-10-18 19:41:30.730] [WARNING] [worker] API rate limit reached for IP: 349
+[2025-10-18 19:41:30.730] [CRITICAL] [api] User 592 logged in successfully
+[2025-10-18 19:41:30.730] [ERROR] [database] Query executed in 35 ms
+[2025-10-18 19:41:31.232] [ERROR] [database] Health check passed
+[2025-10-18 19:41:31.232] [DEBUG] [cache] API rate limit reached for IP: 477
+[2025-10-18 19:41:31.232] [INFO] [cache] Cache hit for key: user_165
+[2025-10-18 19:41:31.736] [DEBUG] [api] Background job completed in 521 seconds
+[2025-10-18 19:41:31.737] [WARNING] [worker] Memory usage at 346%
+[2025-10-18 19:41:31.737] [WARNING] [cache] Cache hit for key: user_479
+[2025-10-18 19:41:32.237] [WARNING] [scheduler] Database connection established
+[2025-10-18 19:41:32.739] [ERROR] [worker] Request processed successfully
+[2025-10-18 19:41:32.740] [CRITICAL] [cache] Health check passed
+[2025-10-18 19:41:33.241] [DEBUG] [auth] Metrics collected successfully
+[2025-10-18 19:41:33.241] [INFO] [database] Memory usage at 71%
+[2025-10-18 19:41:33.746] [ERROR] [database] Session expired for user 766
+[2025-10-18 19:41:33.746] [INFO] [worker] Query executed in 865 ms
+[2025-10-18 19:41:34.251] [WARNING] [auth] Health check passed
+[2025-10-18 19:41:34.755] [WARNING] [database] User 984 logged in successfully
+[2025-10-18 19:41:35.257] [WARNING] [auth] Memory usage at 691%
+[2025-10-18 19:41:35.762] [ERROR] [auth] Configuration reloaded
+[2025-10-18 19:41:36.265] [DEBUG] [cache] New deployment started
+[2025-10-18 19:41:36.265] [DEBUG] [database] Background job completed in 247 seconds
+[2025-10-18 19:41:36.766] [WARNING] [api] Session expired for user 696
+[2025-10-18 19:41:36.766] [CRITICAL] [api] Request processed successfully
+[2025-10-18 19:41:36.766] [INFO] [api] Failed to connect to external service
+[2025-10-18 19:41:37.266] [INFO] [cache] Backup completed
+[2025-10-18 19:41:37.266] [ERROR] [database] API rate limit reached for IP: 200
+[2025-10-18 19:41:37.267] [INFO] [cache] Database connection established
+[2025-10-18 19:41:37.772] [ERROR] [cache] Backup completed
+[2025-10-18 19:41:38.277] [WARNING] [worker] Cache hit for key: user_224
+[2025-10-18 19:41:38.277] [ERROR] [api] Failed to connect to external service
+[2025-10-18 19:41:38.277] [CRITICAL] [worker] Cache hit for key: user_156
+[2025-10-18 19:41:38.782] [CRITICAL] [scheduler] Configuration reloaded
+[2025-10-18 19:41:38.783] [WARNING] [worker] Configuration reloaded
+[2025-10-18 19:41:39.286] [INFO] [database] Database connection established
+[2025-10-18 19:41:39.286] [DEBUG] [worker] Configuration reloaded
+[2025-10-18 19:41:39.286] [WARNING] [scheduler] Cache hit for key: user_832
+[2025-10-18 19:41:39.792] [CRITICAL] [scheduler] Request processed successfully
+[2025-10-18 19:41:39.792] [ERROR] [database] Query executed in 915 ms
+[2025-10-18 19:41:40.297] [DEBUG] [scheduler] Configuration reloaded
+[2025-10-18 19:41:40.297] [CRITICAL] [auth] Failed to connect to external service
+[2025-10-18 19:41:40.802] [ERROR] [api] Metrics collected successfully
+[2025-10-18 19:41:41.305] [DEBUG] [database] User 533 logged in successfully
+[2025-10-18 19:41:41.808] [ERROR] [api] API rate limit reached for IP: 790
+[2025-10-18 19:41:41.808] [WARNING] [scheduler] New deployment started
+[2025-10-18 19:41:42.312] [CRITICAL] [api] API rate limit reached for IP: 28
+[2025-10-18 19:41:42.816] [WARNING] [worker] Database connection established
+[2025-10-18 19:41:43.319] [WARNING] [auth] User 84 logged in successfully
+[2025-10-18 19:41:43.319] [WARNING] [api] Cache hit for key: user_726
+[2025-10-18 19:41:43.824] [ERROR] [worker] API rate limit reached for IP: 128
+[2025-10-18 19:41:43.824] [CRITICAL] [scheduler] Request processed successfully
+[2025-10-18 19:41:44.329] [INFO] [scheduler] Session expired for user 747
+[2025-10-18 19:41:44.830] [ERROR] [database] Cache hit for key: user_733
+[2025-10-18 19:41:44.830] [ERROR] [database] Request processed successfully
+[2025-10-18 19:41:44.830] [INFO] [scheduler] Configuration reloaded
+[2025-10-18 19:41:45.335] [CRITICAL] [cache] Health check passed
+[2025-10-18 19:41:45.840] [CRITICAL] [auth] Configuration reloaded
+[2025-10-18 19:41:45.840] [ERROR] [api] Backup completed
+[2025-10-18 19:41:46.344] [CRITICAL] [api] Session expired for user 377
+[2025-10-18 19:41:46.345] [DEBUG] [database] Memory usage at 990%
+[2025-10-18 19:41:46.345] [INFO] [api] API rate limit reached for IP: 873
+[2025-10-18 19:41:46.850] [DEBUG] [cache] Configuration reloaded
+[2025-10-18 19:41:46.850] [CRITICAL] [worker] Cache hit for key: user_302
+[2025-10-18 19:41:46.850] [INFO] [auth] New deployment started
+[2025-10-18 19:41:47.352] [ERROR] [auth] Database connection established
+[2025-10-18 19:41:47.353] [ERROR] [database] User 939 logged in successfully
+[2025-10-18 19:41:47.353] [CRITICAL] [database] Session expired for user 580
+[2025-10-18 19:41:47.856] [DEBUG] [worker] Query executed in 64 ms
+[2025-10-18 19:41:47.856] [INFO] [scheduler] Request processed successfully
+[2025-10-18 19:41:47.856] [ERROR] [api] Configuration reloaded
+[2025-10-18 19:41:48.360] [DEBUG] [scheduler] Failed to connect to external service
+[2025-10-18 19:41:48.360] [CRITICAL] [cache] Database connection established
+[2025-10-18 19:41:48.862] [CRITICAL] [scheduler] Memory usage at 250%
+[2025-10-18 19:41:49.367] [CRITICAL] [scheduler] Session expired for user 779
+[2025-10-18 19:41:49.368] [WARNING] [worker] Health check passed
+[2025-10-18 19:41:49.368] [CRITICAL] [auth] Configuration reloaded
+[2025-10-18 19:41:49.870] [DEBUG] [cache] Query executed in 563 ms
+[2025-10-18 19:41:49.870] [ERROR] [scheduler] Failed to connect to external service
+[2025-10-18 19:41:49.870] [INFO] [scheduler] User 279 logged in successfully
+[2025-10-18 19:41:50.375] [INFO] [worker] Configuration reloaded
+[2025-10-18 19:41:50.879] [DEBUG] [database] Configuration reloaded
+[2025-10-18 19:41:50.879] [DEBUG] [worker] Request processed successfully
+[2025-10-18 19:41:51.385] [CRITICAL] [database] Backup completed
+[2025-10-18 19:41:51.385] [ERROR] [worker] Memory usage at 91%
+[2025-10-18 19:41:51.888] [DEBUG] [scheduler] Request processed successfully
+[2025-10-18 19:41:52.392] [ERROR] [cache] Query executed in 378 ms
+[2025-10-18 19:41:52.393] [DEBUG] [worker] User 276 logged in successfully
+[2025-10-18 19:41:52.393] [WARNING] [auth] API rate limit reached for IP: 296
+[2025-10-18 19:41:52.897] [INFO] [cache] Background job completed in 624 seconds
+[2025-10-18 19:41:52.897] [CRITICAL] [api] New deployment started
+[2025-10-18 19:41:53.401] [DEBUG] [cache] Health check passed
+[2025-10-18 19:41:53.906] [CRITICAL] [api] Query executed in 783 ms
+[2025-10-18 19:41:53.906] [WARNING] [api] Health check passed
+[2025-10-18 19:41:53.906] [ERROR] [scheduler] New deployment started
+[2025-10-18 19:41:54.409] [INFO] [worker] Query executed in 198 ms
+[2025-10-18 19:41:54.410] [ERROR] [worker] Background job completed in 840 seconds
+[2025-10-18 19:41:54.410] [WARNING] [scheduler] Cache hit for key: user_361
+[2025-10-18 19:41:54.915] [CRITICAL] [worker] Database connection established
+[2025-10-18 19:41:54.915] [WARNING] [database] Memory usage at 117%
+[2025-10-18 19:41:54.915] [CRITICAL] [worker] Health check passed
+[2025-10-18 19:41:55.418] [INFO] [cache] Failed to connect to external service
+[2025-10-18 19:41:55.418] [CRITICAL] [scheduler] API rate limit reached for IP: 988
+[2025-10-18 19:41:55.923] [ERROR] [database] Cache hit for key: user_518
+[2025-10-18 19:41:55.923] [DEBUG] [scheduler] Database connection established
+[2025-10-18 19:41:55.923] [ERROR] [api] Metrics collected successfully
+[2025-10-18 19:41:56.425] [DEBUG] [api] Metrics collected successfully
+[2025-10-18 19:41:56.426] [INFO] [api] Background job completed in 750 seconds
+[2025-10-18 19:41:56.426] [CRITICAL] [auth] Cache hit for key: user_824
+[2025-10-18 19:41:56.931] [WARNING] [database] Session expired for user 631
+[2025-10-18 19:41:56.931] [CRITICAL] [cache] Memory usage at 324%
+[2025-10-18 19:41:57.436] [CRITICAL] [database] Cache hit for key: user_382
+[2025-10-18 19:41:57.436] [CRITICAL] [api] Database connection established
+[2025-10-18 19:41:57.436] [ERROR] [scheduler] User 671 logged in successfully
+[2025-10-18 19:41:57.941] [DEBUG] [database] Database connection established
+[2025-10-18 19:41:57.941] [INFO] [database] Failed to connect to external service
+[2025-10-18 19:41:57.941] [DEBUG] [scheduler] User 339 logged in successfully
+[2025-10-18 19:41:58.445] [CRITICAL] [scheduler] Failed to connect to external service
+[2025-10-18 19:41:58.445] [CRITICAL] [database] API rate limit reached for IP: 288
+[2025-10-18 19:41:58.948] [CRITICAL] [worker] API rate limit reached for IP: 681
+[2025-10-18 19:41:58.948] [DEBUG] [scheduler] Query executed in 318 ms
+[2025-10-18 19:41:59.454] [ERROR] [scheduler] User 958 logged in successfully
+[2025-10-18 19:41:59.454] [DEBUG] [auth] User 924 logged in successfully
+[2025-10-18 19:41:59.956] [WARNING] [cache] Configuration reloaded
+[2025-10-18 19:42:00.460] [DEBUG] [worker] Background job completed in 471 seconds
+[2025-10-18 19:42:00.960] [DEBUG] [worker] Cache hit for key: user_471
+[2025-10-18 19:42:00.961] [ERROR] [auth] Request processed successfully
+[2025-10-18 19:42:00.961] [DEBUG] [scheduler] Backup completed
+[2025-10-18 19:47:26.876] [WARNING] [api] Memory usage at 529%
+[2025-10-18 19:47:28.878] [INFO] [cache] Backup completed
+[2025-10-18 19:47:28.879] [WARNING] [cache] Metrics collected successfully
+[2025-10-18 19:47:28.879] [DEBUG] [api] Memory usage at 610%
+[2025-10-18 19:47:30.882] [DEBUG] [scheduler] New deployment started
+[2025-10-18 19:47:30.883] [DEBUG] [cache] Session expired for user 485
+[2025-10-18 19:47:30.883] [WARNING] [database] Request processed successfully
+[2025-10-18 19:47:32.885] [INFO] [cache] User 777 logged in successfully
+[2025-10-18 19:47:32.886] [WARNING] [api] Session expired for user 531
+[2025-10-18 19:47:32.886] [WARNING] [auth] Metrics collected successfully
+[2025-10-18 19:47:34.886] [INFO] [api] Metrics collected successfully
+[2025-10-18 19:47:34.886] [WARNING] [cache] Backup completed
+[2025-10-18 19:47:36.887] [ERROR] [scheduler] Metrics collected successfully

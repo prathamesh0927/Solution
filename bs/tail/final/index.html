@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Log Viewer</title>
+  </head>
+  <body>
+    <div id="status">Disconnected</div>
+    <div
+      id="logs"
+      style="height: 500px; overflow-y: auto; border: 1px solid red"
+    ></div>
+    <script>
+      const ws = new WebSocket("ws://localhost:8000/logs");
+      const status = document.getElementById("status");
+      const logs = document.getElementById("logs");
+
+      ws.onopen = () => {
+        status.textContent = "Connected";
+      };
+
+      ws.onmessage = (event) => {
+        const data = JSON.parse(event.data);
+        data.lines.forEach((line) => {
+          const div = document.createElement("div");
+          div.textContent = line;
+          logs.appendChild(div);
+        });
+        // Scroll to bottom after all lines are added
+        logs.scrollTop = logs.scrollHeight;
+      };
+
+      ws.onclose = () => {
+        status.textContent = "Disconnected";
+      };
+    </script>
+  </body>
+</html>

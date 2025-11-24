@@ -1,0 +1,12 @@
+create a markup file. 
+I want to learn the top 100 sql queries that are widely asked in the interviews. 
+take library management system as example.
+Create few tables show some records in it to demonstrate the queries.
+First the tables and records there releationships.
+Then write a qustion and the query and answer for it.
+Give me top 100 sql queries that are widely asked in the interviews. for the same library system.
+Covering all the topics and the widely asked interview questions.
+
+
+
+

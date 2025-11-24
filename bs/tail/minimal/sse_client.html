@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <pre id="logs"></pre>
+    <script>
+        const eventSource = new EventSource('http://localhost:8000/sse/logs');
+        const logs = document.getElementById('logs');
+        
+        eventSource.onmessage = (event) => {
+            const data = JSON.parse(event.data);
+            if (data.lines) {
+                data.lines.forEach(line => {
+                    logs.textContent += line + '\n';
+                });
+            }
+        };
+    </script>
+</body>
+</html>

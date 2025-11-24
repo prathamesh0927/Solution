@@ -1,0 +1,13 @@
+# Python one-liners for quick log generation
+
+# 1. Simple timestamp appender (run in terminal):
+python3 -c "import time; i=1; exec('while 1: open(\"test.log\",\"a\").write(f\"Log {i} - {time.ctime()}\n\"); print(f\"Added log {i}\"); i+=1; time.sleep(1)')"
+
+# 2. With formatted timestamps:
+python3 -c "from datetime import datetime as d; import time; [print(f'Log {i} - {d.now()}') or open('test.log','a').write(f'Log {i} - {d.now()}\n') or time.sleep(1) for i in iter(int, 1)]"
+
+# 3. Bash one-liner:
+while true; do echo "[$(date '+%H:%M:%S')] Log $RANDOM" | tee -a test.log; sleep 1; done
+
+# 4. Even simpler bash:
+watch -n 1 'echo "$(date): New log entry" >> test.log && tail -n 1 test.log'

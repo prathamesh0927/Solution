@@ -1,0 +1,12 @@
+write requirement for lld for this problem 
+Inventory Tracker
+Problem Statement: Design a system to track inventory across multiple warehouses for an SME supply chain platform. The system must manage products, their stock levels in different warehouses, and trigger alerts when stock falls below a configurable threshold (e.g., 10 units). Support adding/removing stock, checking availability for orders, and querying stock by product or warehouse. Ensure the design handles concurrent updates and supports future features like stock transfer between warehouses.
+write java classes ... 
+solid principles.... 
+design patterns 
+Shortest code fillling the requirement.
+Note this is for interview so the i should be able to write the amount of code in 20 minutes.
+Write only limited code to fulfill the requirement and make it as simple as possible.
+Note use as much patterns add comment for me to understand.
+and i should be able to compile.
+keep it under 250 lines in a single file to explain to the interviewer

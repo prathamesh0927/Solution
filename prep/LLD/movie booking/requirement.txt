@@ -1,0 +1,12 @@
+write requirement for lld for this problem 
+movie booking system.
+write java classes ... 
+solid principles.... 
+design patterns..
+Covering all the key aspect
+Shortest code fillling the requirement.
+Note this is for interview so the i should be able to write the amount of code in 20 minutes.
+Write only limited code to fulfill the requirement and make it as simple as possible.
+Note use as much patterns add comment for me to understand.
+and i should be able to compile.
+keep it under 250 lines in a single file to explain to the interviewer

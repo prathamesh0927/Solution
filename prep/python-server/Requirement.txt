@@ -1,0 +1,5 @@
+I want to learn python fast api and sql alchemy, 
+Make an end to end application server using fast api and sql alchemy, Implement all the widely used funcationality for webserver.
+make a production ready server with all the best practices and security measures, I want to learn it so write comment in code to 
+understand the code. in depth and make it fully funcational backend server.
+Use the modern uv for package manager and other things. needed use all the latest design patterns and best practices.
